@@ -1,0 +1,17 @@
+{
+  "name": "umi-demo",
+  "version": "1.0.0",
+  "main": "cli.js",
+  "scripts": {
+    "start": "nodemon src/cli.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "nodemon": "^3.1.10",
+    "tapable": "^2.2.2"
+  }
+}
